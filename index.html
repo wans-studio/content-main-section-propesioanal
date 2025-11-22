@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Content Main Section - Modern, Interactive Web Experience">
+    <link rel="icon" type="image/png" href="images/pp1.jpg">
+    <title>content main section propesional - by JiwanDev</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Hero Section with Parallax -->
+    <section class="hero-section parallax" id="hero" role="banner">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Selamat Datang di Platform Profesional Kami</h1>
+            <p class="hero-subtitle animate-fade-in">Solusi inovatif untuk kebutuhan bisnis modern Anda</p>
+            <button class="cta-button animate-fade-in" onclick="scrollToSection('main-content')" aria-label="Jelajahi lebih lanjut">
+                Jelajahi Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            
+            <!-- Section 1: Feature Grid -->
+            <section class="content-section" id="features">
+                <h2 class="section-title scroll-animate">Fitur Unggulan Kami</h2>
+                <p class="section-subtitle scroll-animate">Teknologi terdepan untuk mendukung kesuksesan Anda</p>
+                
+                <div class="grid-layout grid-3">
+                    <div class="content-card scroll-animate" data-tooltip="Klik untuk detail lebih lanjut">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Arsitektur Modern</h3>
+                        <p class="card-description">Dibangun dengan teknologi terkini untuk performa optimal dan skalabilitas tinggi.</p>
+                        <button class="card-link" onclick="openModal('modal1')" aria-label="Baca selengkapnya tentang Arsitektur Modern">
+                            Pelajari Lebih Lanjut →
+                        </button>
+                    </div>
+
+                    <div class="content-card scroll-animate" data-tooltip="Informasi keamanan tingkat enterprise">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Keamanan Terjamin</h3>
+                        <p class="card-description">Enkripsi end-to-end dan standar keamanan internasional untuk melindungi data Anda.</p>
+                        <button class="card-link" onclick="openModal('modal2')" aria-label="Baca selengkapnya tentang Keamanan">
+                            Pelajari Lebih Lanjut →
+                        </button>
+                    </div>
+
+                    <div class="content-card scroll-animate" data-tooltip="Support 24/7 untuk Anda">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Dukungan 24/7</h3>
+                        <p class="card-description">Tim profesional kami siap membantu Anda kapan saja, di mana saja.</p>
+                        <button class="card-link" onclick="openModal('modal3')" aria-label="Baca selengkapnya tentang Dukungan">
+                            Pelajari Lebih Lanjut →
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Image Carousel -->
+            <section class="content-section carousel-section" id="showcase">
+                <h2 class="section-title scroll-animate">Galeri Proyek</h2>
+                <p class="section-subtitle scroll-animate">Lihat hasil kerja dan pencapaian kami</p>
+                
+                <div class="carousel-container scroll-animate">
+                    <div class="carousel" role="region" aria-label="Galeri gambar proyek">
+                        <button class="carousel-btn carousel-btn-prev" onclick="moveCarousel(-1)" aria-label="Gambar sebelumnya">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        
+                        <div class="carousel-track">
+                            <div class="carousel-slide active">
+                                <div class="carousel-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                    <div class="carousel-content">
+                                        <h3>Proyek Enterprise A</h3>
+                                        <p>Solusi digital untuk perusahaan multinasional</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <div class="carousel-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                    <div class="carousel-content">
+                                        <h3>Platform E-Commerce</h3>
+                                        <p>Sistem perdagangan online terintegrasi</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <div class="carousel-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                    <div class="carousel-content">
+                                        <h3>Aplikasi Mobile</h3>
+                                        <p>Pengalaman pengguna yang seamless</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <div class="carousel-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                                    <div class="carousel-content">
+                                        <h3>Dashboard Analytics</h3>
+                                        <p>Visualisasi data real-time yang powerful</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="carousel-btn carousel-btn-next" onclick="moveCarousel(1)" aria-label="Gambar berikutnya">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div class="carousel-indicators" role="tablist" aria-label="Indikator slide">
+                        <button class="indicator active" onclick="goToSlide(0)" aria-label="Slide 1" role="tab"></button>
+                        <button class="indicator" onclick="goToSlide(1)" aria-label="Slide 2" role="tab"></button>
+                        <button class="indicator" onclick="goToSlide(2)" aria-label="Slide 3" role="tab"></button>
+                        <button class="indicator" onclick="goToSlide(3)" aria-label="Slide 4" role="tab"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Statistics with Parallax -->
+            <section class="content-section stats-section parallax-light" id="stats">
+                <div class="stats-overlay"></div>
+                <div class="stats-content">
+                    <h2 class="section-title scroll-animate">Pencapaian Kami</h2>
+                    <div class="grid-layout grid-4">
+                        <div class="stat-card scroll-animate">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Proyek Selesai</div>
+                        </div>
+                        <div class="stat-card scroll-animate">
+                            <div class="stat-number" data-target="1200">0</div>
+                            <div class="stat-label">Klien Puas</div>
+                        </div>
+                        <div class="stat-card scroll-animate">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Penghargaan</div>
+                        </div>
+                        <div class="stat-card scroll-animate">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Services Grid -->
+            <section class="content-section" id="services">
+                <h2 class="section-title scroll-animate">Layanan Kami</h2>
+                <p class="section-subtitle scroll-animate">Solusi komprehensif untuk semua kebutuhan digital Anda</p>
+                
+                <div class="grid-layout grid-2">
+                    <div class="service-card scroll-animate">
+                        <div class="service-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="service-content">
+                            <h3>Pengembangan Web</h3>
+                            <p>Website responsif dan modern dengan teknologi terkini untuk meningkatkan presence online Anda.</p>
+                            <ul class="service-features">
+                                <li>✓ Desain Responsif</li>
+                                <li>✓ SEO Optimized</li>
+                                <li>✓ Performance Tinggi</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card scroll-animate">
+                        <div class="service-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="service-content">
+                            <h3>Aplikasi Mobile</h3>
+                            <p>Aplikasi mobile native dan hybrid untuk iOS dan Android dengan user experience terbaik.</p>
+                            <ul class="service-features">
+                                <li>✓ Cross-Platform</li>
+                                <li>✓ UI/UX Modern</li>
+                                <li>✓ Offline Support</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card scroll-animate">
+                        <div class="service-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="service-content">
+                            <h3>Cloud Solutions</h3>
+                            <p>Infrastruktur cloud yang scalable dan aman untuk mendukung pertumbuhan bisnis Anda.</p>
+                            <ul class="service-features">
+                                <li>✓ Auto Scaling</li>
+                                <li>✓ High Availability</li>
+                                <li>✓ Disaster Recovery</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card scroll-animate">
+                        <div class="service-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                        <div class="service-content">
+                            <h3>Konsultasi IT</h3>
+                            <p>Panduan strategis dan teknis untuk transformasi digital perusahaan Anda.</p>
+                            <ul class="service-features">
+                                <li>✓ Strategic Planning</li>
+                                <li>✓ Technology Audit</li>
+                                <li>✓ Best Practices</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 5: Testimonials -->
+            <section class="content-section testimonial-section" id="testimonials">
+                <h2 class="section-title scroll-animate">Apa Kata Klien Kami</h2>
+                <div class="grid-layout grid-3">
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>JD</span>
+                        </div>
+                        <p class="testimonial-text">"Pelayanan yang luar biasa dan hasil yang melebihi ekspektasi. Tim yang sangat profesional!"</p>
+                        <div class="testimonial-author">
+                            <strong>John Doe</strong>
+                            <span>CEO, Tech Corp</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>SA</span>
+                        </div>
+                        <p class="testimonial-text">"Proyek selesai tepat waktu dengan kualitas terbaik. Sangat merekomendasikan!"</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah Anderson</strong>
+                            <span>Marketing Director</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>MK</span>
+                        </div>
+                        <p class="testimonial-text">"Solusi yang inovatif dan support yang responsif. Partner terbaik untuk digital transformation!"</p>
+                        <div class="testimonial-author">
+                            <strong>Michael Kim</strong>
+                            <span>CTO, Innovation Labs</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="content-section cta-section scroll-animate">
+                <div class="cta-content">
+                    <h2>Siap Memulai Proyek Anda?</h2>
+                    <p>Mari wujudkan ide Anda bersama tim profesional kami</p>
+                    <button class="cta-button-large" onclick="openModal('contact')" aria-label="Hubungi kami sekarang">
+                        Hubungi Kami Sekarang
+                    </button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Modal Templates -->
+    <div id="modal1" class="modal" role="dialog" aria-labelledby="modal1-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal1')" aria-label="Tutup modal">×</button>
+            <h2 id="modal1-title">Arsitektur Modern</h2>
+            <p>Platform kami dibangun dengan arsitektur microservices yang scalable dan maintainable. Menggunakan teknologi cloud-native untuk memastikan performa optimal dan ketersediaan tinggi.</p>
+            <ul>
+                <li>Containerized deployment dengan Kubernetes</li>
+                <li>API-first architecture untuk integrasi mudah</li>
+                <li>Event-driven communication untuk real-time updates</li>
+                <li>Automated CI/CD pipeline untuk deployment cepat</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal" role="dialog" aria-labelledby="modal2-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal2')" aria-label="Tutup modal">×</button>
+            <h2 id="modal2-title">Keamanan Terjamin</h2>
+            <p>Keamanan data Anda adalah prioritas utama kami. Kami menerapkan standar keamanan internasional dan best practices industry.</p>
+            <ul>
+                <li>Enkripsi AES-256 untuk data at rest</li>
+                <li>TLS 1.3 untuk data in transit</li>
+                <li>Multi-factor authentication (MFA)</li>
+                <li>Regular security audits dan penetration testing</li>
+                <li>Compliance dengan GDPR dan ISO 27001</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal" role="dialog" aria-labelledby="modal3-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal3')" aria-label="Tutup modal">×</button>
+            <h2 id="modal3-title">Dukungan 24/7</h2>
+            <p>Tim support kami siap membantu Anda kapan saja dengan response time yang cepat dan solusi yang efektif.</p>
+            <ul>
+                <li>Live chat support 24/7</li>
+                <li>Email support dengan SLA 2 jam</li>
+                <li>Phone support untuk urgent issues</li>
+                <li>Dedicated account manager untuk enterprise clients</li>
+                <li>Knowledge base dan documentation lengkap</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="contact" class="modal" role="dialog" aria-labelledby="contact-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('contact')" aria-label="Tutup modal">×</button>
+            <h2 id="contact-title">Hubungi Kami</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Tooltip Container -->
+    <div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+
+    <div class="watermark">by JiwanDev</div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="./script.js"></script>
+</body>
+
+</html>
